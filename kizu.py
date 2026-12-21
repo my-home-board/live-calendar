@@ -51,9 +51,6 @@ def fetch_kizu(artist):
         except ValueError:
             continue
 
-        if day < today:
-            continue
-
         title = lines[i - 1]
 
         if (

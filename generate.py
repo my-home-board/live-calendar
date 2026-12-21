@@ -47,8 +47,10 @@ def field(text, label, next_labels):
 def fetch_fanpla(artist):
     now = datetime.now(TZ).date()
     events = []
+    seen_urls = set()
 
-    for offset in range(13):
+    # 過去3か月分も含め、終わったライブも残す
+    for offset in range(-3, 13):
         y = now.year + (now.month - 1 + offset) // 12
         m = (now.month - 1 + offset) % 12 + 1
 
@@ -68,6 +70,10 @@ def fetch_fanpla(artist):
                 links.append(url)
 
         for url in links:
+            if url in seen_urls:
+                continue
+            seen_urls.add(url)
+
             detail = soup_for(url)
             text = detail.get_text("\n", strip=True)
 
@@ -81,8 +87,6 @@ def fetch_fanpla(artist):
                 )
 
             day = date(*map(int, match.groups()))
-            if day < now:
-                continue
 
             title_tag = detail.find(["h1", "h2"])
             before = text.split("公演日")[0].splitlines()
@@ -195,7 +199,7 @@ def fold(line):
     return "\r\n".join(out)
 
 
-def write_calendar(events, calendar_name, dest):
+def write_calendar(events, calendar_name, dest, extra_blocks=()):
     stamp = datetime.now(
         ZoneInfo("UTC")
     ).strftime("%Y%m%dT%H%M%SZ")
@@ -226,31 +230,65 @@ def write_calendar(events, calendar_name, dest):
             "END:VEVENT",
         ]
 
-    lines.append("END:VCALENDAR")
+    body = "\r\n".join(
+        fold(line) for line in lines
+    ) + "\r\n"
+    body += "".join(
+        block + "\r\n" for _, block in extra_blocks
+    )
+    body += "END:VCALENDAR\r\n"
 
     dest.parent.mkdir(
         parents=True, exist_ok=True
     )
-    dest.write_bytes(
-        (
-            "\r\n".join(
-                fold(line) for line in lines
-            ) + "\r\n"
-        ).encode("utf-8")
-    )
+    dest.write_bytes(body.encode("utf-8"))
 
     print(
-        f"Generated {len(events)} events: {dest}"
+        f"Generated {len(events) + len(extra_blocks)}"
+        f" events: {dest}"
     )
+
+
+def archived_past_blocks(path, new_uids):
+    """既存ICSにある過去の予定を、消えずに残すため引き継ぐ。"""
+    if not path.exists():
+        return []
+
+    today = datetime.now(TZ).strftime("%Y%m%d")
+    kept = []
+
+    for dt, block in read_event_blocks(path):
+        if not dt or dt[:8] >= today:
+            continue
+
+        uid_match = re.search(
+            r"^UID:(.+)$", block, flags=re.M
+        )
+        uid = (
+            uid_match.group(1).strip()
+            if uid_match
+            else ""
+        )
+        if uid in new_uids:
+            continue
+
+        kept.append((dt, block))
+
+    return kept
 
 
 def write_artist_calendar(
     events, artist_id, artist_name
 ):
+    dest = ROOT / "docs" / f"{artist_id}.ics"
+    new_uids = {e["uid"] for e in events}
+    extra = archived_past_blocks(dest, new_uids)
+
     write_calendar(
         events,
         artist_name,
-        ROOT / "docs" / f"{artist_id}.ics",
+        dest,
+        extra_blocks=extra,
     )
 
 

@@ -25,8 +25,8 @@ def fetch_nightmare(artist):
     events = []
     seen = set()
 
-    # 現在月から12か月先まで確認する
-    for offset in range(13):
+    # 過去3か月から12か月先まで確認する（終わったライブも残す）
+    for offset in range(-3, 13):
         year = today.year + (today.month - 1 + offset) // 12
         month = (today.month - 1 + offset) % 12 + 1
 
@@ -70,8 +70,6 @@ def fetch_nightmare(artist):
                 raise ValueError(f"公演日を取得できません: {detail_url}")
 
             show_date = date(*map(int, date_match.groups()))
-            if show_date < today:
-                continue
 
            
             # 一覧ページから公演タイトルを取得
