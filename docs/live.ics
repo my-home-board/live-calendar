@@ -6,8 +6,612 @@ METHOD:PUBLISH
 X-WR-CALNAME:LIVE SCHEDULE
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
+UID:mama-39466@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20260906T173000
+DTEND;TZID=Asia/Tokyo:20260906T203000
+SUMMARY:【MAMA.】MAMA. 三ヶ月連続ONE MAN LIVE「水深-10994m」
+LOCATION:東京都 下北沢近松
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/39
+ 466\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/39466
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-40633@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20260910T180000
+DTEND;TZID=Asia/Tokyo:20260910T210000
+SUMMARY:【MAMA.】DRUGS presents 感染審問会 vol.1
+LOCATION:東京都 池袋EDGE
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/40
+ 633\n開場/開演: 18:00 / 18:30
+URL:https://mama.fanpla.jp/live_information/detail/40633
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-42223@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20260911T173000
+DTEND;TZID=Asia/Tokyo:20260911T203000
+SUMMARY:【MAMA.】MAMA. 単独公演「命が泣いている。-序-」
+LOCATION:埼玉県 浦和Narciss
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/42
+ 223\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/42223
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-42228@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20260916T173000
+DTEND;TZID=Asia/Tokyo:20260916T203000
+SUMMARY:【MAMA.】MAMA. 命依生誕 単独公演 「命が泣いている
+ 。」
+LOCATION:埼玉県 埼玉会館 (小ホール)
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/42
+ 228\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/42228
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-4984@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;TZID=Asia/Tokyo:20260919T170000
+DTEND;TZID=Asia/Tokyo:20260919T200000
+SUMMARY:【NIGHTMARE】TOUR 2026 極夜行 <神奈川・横浜BAY HALL>
+LOCATION:横浜BAY HALL
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/4984\n
+ 開場/開演: OPEN 16:15 / START 17:00
+URL:https://nightmare-web.com/schedule/detail/4984
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-4995@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:【NIGHTMARE】34thシングル「極夜行」リリースイベン
+ ト
+LOCATION:
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/4995\n
+ 開場/開演: 未掲載
+URL:https://nightmare-web.com/schedule/detail/4995
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-41203@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20260920T133000
+DTEND;TZID=Asia/Tokyo:20260920T163000
+SUMMARY:【MAMA.】Vijuttoke主催「Vijuttoke!!Festtoke!!2026」
+LOCATION:愛知県 名古屋E.L.L3会場（ElectricLadyLand / ell.FITS ALL 
+ / ell.SIZE）
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/41
+ 203\n開場/開演: 13:30 / 14:30
+URL:https://mama.fanpla.jp/live_information/detail/41203
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43926@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20260921T205000
+DTEND;TZID=Asia/Tokyo:20260921T235000
+SUMMARY:【MAMA.】かごめ&真presents 「やってみようvol.6」
+LOCATION:東京都 Like an Edison東京本店
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 926\n開場/開演: 20:50 / 21:00
+URL:https://mama.fanpla.jp/live_information/detail/43926
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-4985@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;TZID=Asia/Tokyo:20260923T170000
+DTEND;TZID=Asia/Tokyo:20260923T200000
+SUMMARY:【NIGHTMARE】TOUR 2026 極夜行 <埼玉・HEAVEN'S ROCK さい
+ たま新都心 VJ-3>
+LOCATION:HEAVEN'S ROCK さいたま新都心 VJ-3
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/4985\n
+ 開場/開演: OPEN 16:30 / START 17:00
+URL:https://nightmare-web.com/schedule/detail/4985
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-4996@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:【NIGHTMARE】34thシングル「極夜行」リリースイベン
+ ト
+LOCATION:
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/4996\n
+ 開場/開演: 未掲載
+URL:https://nightmare-web.com/schedule/detail/4996
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-39470@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20260925T180000
+DTEND;TZID=Asia/Tokyo:20260925T210000
+SUMMARY:【MAMA.】MAMA. presents 三ヶ月連続2MAN LIVE 「浸水」
+LOCATION:東京都 大塚Hearts+
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/39
+ 470\n開場/開演: 18:00 / 18:30
+URL:https://mama.fanpla.jp/live_information/detail/39470
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-4986@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;TZID=Asia/Tokyo:20260926T170000
+DTEND;TZID=Asia/Tokyo:20260926T200000
+SUMMARY:【NIGHTMARE】TOUR 2026 極夜行 <宮城・仙台GIGS>
+LOCATION:仙台GIGS
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/4986\n
+ 開場/開演: OPEN 16:30 / START 17:00
+URL:https://nightmare-web.com/schedule/detail/4986
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-5007@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;TZID=Asia/Tokyo:20260927T170000
+DTEND;TZID=Asia/Tokyo:20260927T200000
+SUMMARY:【NIGHTMARE】MACANA 30th ANNIVERSARY LIVE MACANA
+LOCATION:仙台MACANA
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/5007\n
+ 開場/開演: OPEN 16:30 / START 17:00
+URL:https://nightmare-web.com/schedule/detail/5007
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-4997@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:【NIGHTMARE】34thシングル「極夜行」リリースイベン
+ ト
+LOCATION:
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/4997\n
+ 開場/開演: 未掲載
+URL:https://nightmare-web.com/schedule/detail/4997
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-41256@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20260929T103000
+DTEND;TZID=Asia/Tokyo:20260929T133000
+SUMMARY:【MAMA.】BugLug主催Fes.『バグサミ 2026東京』
+LOCATION:東京都 Spotify O-EAST/Spotify O-WEST/Spotify O-Crest/Spotify O-
+ nest/duo MUSIC EXCHANGE/clubasia
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/41
+ 256\n開場/開演: 10:30 / 12:00
+URL:https://mama.fanpla.jp/live_information/detail/41256
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-4987@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;TZID=Asia/Tokyo:20260930T183000
+DTEND;TZID=Asia/Tokyo:20260930T213000
+SUMMARY:【NIGHTMARE】TOUR 2026 極夜行 <愛知・名古屋ダイアモ
+ ンドホール>
+LOCATION:名古屋ダイアモンドホール
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/4987\n
+ 開場/開演: OPEN 18:00 / START 18:30
+URL:https://nightmare-web.com/schedule/detail/4987
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-4988@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;TZID=Asia/Tokyo:20261001T183000
+DTEND;TZID=Asia/Tokyo:20261001T213000
+SUMMARY:【NIGHTMARE】TOUR 2026 極夜行 <大阪・BIGCAT>
+LOCATION:BIGCAT
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/4988\n
+ 開場/開演: OPEN 18:00 / START 18:30
+URL:https://nightmare-web.com/schedule/detail/4988
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-4998@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:【NIGHTMARE】34thシングル「極夜行」リリースイベン
+ ト
+LOCATION:
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/4998\n
+ 開場/開演: 未掲載
+URL:https://nightmare-web.com/schedule/detail/4998
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-5005@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;TZID=Asia/Tokyo:20261004T183000
+DTEND;TZID=Asia/Tokyo:20261004T213000
+SUMMARY:【NIGHTMARE】SHINJUKU LOFT 50th ANNIVERSARY「緊急開催！ア
+ コギ1本どっかんのどじまん」
+LOCATION:新宿LOFT
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/5005\n
+ 開場/開演: OPEN 17:30 / START 18:30
+URL:https://nightmare-web.com/schedule/detail/5005
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-42733@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261005T163000
+DTEND;TZID=Asia/Tokyo:20261005T193000
+SUMMARY:【MAMA.】BlackHole -17th Anniversary -【真夏の聖戦】
+LOCATION:東京都 池袋BlackHole
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/42
+ 733\n開場/開演: 16:30 / 17:00
+URL:https://mama.fanpla.jp/live_information/detail/42733
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43983@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261011T173000
+DTEND;TZID=Asia/Tokyo:20261011T203000
+SUMMARY:【MAMA.】1st SINGLE RELEASE ONE MAN TOUR 「湖に沈んだ街」
+LOCATION:千葉県 DOMe柏
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 983\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/43983
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43933@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261013T180000
+DTEND;TZID=Asia/Tokyo:20261013T210000
+SUMMARY:【MAMA.】MAMA. × グラビティ共同主催 「臨月」
+LOCATION:東京都 池袋BlackHole
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 933\n開場/開演: 18:00 / 18:30
+URL:https://mama.fanpla.jp/live_information/detail/43933
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43984@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261016T173000
+DTEND;TZID=Asia/Tokyo:20261016T203000
+SUMMARY:【MAMA.】1st SINGLE RELEASE ONE MAN TOUR 「湖に沈んだ街」
+LOCATION:神奈川県 川崎セルビアンナイト
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 984\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/43984
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-4999@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:【NIGHTMARE】34thシングル「極夜行」リリースイベン
+ ト
+LOCATION:
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/4999\n
+ 開場/開演: 未掲載
+URL:https://nightmare-web.com/schedule/detail/4999
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-42065@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261018T170000
+DTEND;TZID=Asia/Tokyo:20261018T200000
+SUMMARY:【MAMA.】Home party
+LOCATION:茨城県 club SONIC mito
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/42
+ 065\n開場/開演: 17:00 / 17:30
+URL:https://mama.fanpla.jp/live_information/detail/42065
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43985@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261019T173000
+DTEND;TZID=Asia/Tokyo:20261019T203000
+SUMMARY:【MAMA.】1st SINGLE RELEASE ONE MAN TOUR 「湖に沈んだ街」
+LOCATION:茨城県 club SONIC 水戸
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 985\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/43985
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-4989@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;TZID=Asia/Tokyo:20261019T183000
+DTEND;TZID=Asia/Tokyo:20261019T213000
+SUMMARY:【NIGHTMARE】TOUR 2026 極夜行 <北海道・札幌cube garden>
+LOCATION:札幌cube garden
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/4989\n
+ 開場/開演: OPEN 18:00 / START 18:30
+URL:https://nightmare-web.com/schedule/detail/4989
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-4990@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;TZID=Asia/Tokyo:20261020T173000
+DTEND;TZID=Asia/Tokyo:20261020T203000
+SUMMARY:【NIGHTMARE】TOUR 2026 極夜行 <北海道・札幌cube garden>
+LOCATION:札幌cube garden
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/4990\n
+ 開場/開演: OPEN 17:00 / START 17:30
+URL:https://nightmare-web.com/schedule/detail/4990
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43927@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261023T205000
+DTEND;TZID=Asia/Tokyo:20261023T235000
+SUMMARY:【MAMA.】かごめ&真presents「やってみようvol.7」
+LOCATION:東京都 Like an Edison東京本店
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 927\n開場/開演: 20:50 / 21:00
+URL:https://mama.fanpla.jp/live_information/detail/43927
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43124@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261026T163000
+DTEND;TZID=Asia/Tokyo:20261026T193000
+SUMMARY:【MAMA.】MASKED HALLOWEEN 2026 -7days+1- day.2「NIGHTMARE IN WON
+ DERLAND」
+LOCATION:東京都 SHIBUYA PLEASURE PLEASURE
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 124\n開場/開演: 16:30 / 17:00
+URL:https://mama.fanpla.jp/live_information/detail/43124
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-4991@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;TZID=Asia/Tokyo:20261026T183000
+DTEND;TZID=Asia/Tokyo:20261026T213000
+SUMMARY:【NIGHTMARE】TOUR 2026 極夜行 <千葉・柏PALOOZA>
+LOCATION:柏PALOOZA
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/4991\n
+ 開場/開演: OPEN 18:00 / START 18:30
+URL:https://nightmare-web.com/schedule/detail/4991
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-5008@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;TZID=Asia/Tokyo:20261028T190000
+DTEND;TZID=Asia/Tokyo:20261028T220000
+SUMMARY:【NIGHTMARE】The Dead of Night CitY  ONE MAN LIVE「DEVIL LOVE
+ 」
+LOCATION:BLAZE GOTANDA
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/5008\n
+ 開場/開演: OPEN 18:00 / START 19:00
+URL:https://nightmare-web.com/schedule/detail/5008
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43925@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261103T183000
+DTEND;TZID=Asia/Tokyo:20261103T213000
+SUMMARY:【MAMA.】CHAQLA.vs MAMA.2MANLIVE 【毒入りミルクはスピ
+ の味】
+LOCATION:東京都 SHIBUYA THE GAME
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 925\n開場/開演: 18:30 / 19:00
+URL:https://mama.fanpla.jp/live_information/detail/43925
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-4992@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;TZID=Asia/Tokyo:20261104T183000
+DTEND;TZID=Asia/Tokyo:20261104T213000
+SUMMARY:【NIGHTMARE】TOUR 2026 極夜行 <福岡・DRUM Be-1>
+LOCATION:DRUM Be-1
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/4992\n
+ 開場/開演: OPEN 18:00 / START 18:30
+URL:https://nightmare-web.com/schedule/detail/4992
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-4993@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;TZID=Asia/Tokyo:20261105T173000
+DTEND;TZID=Asia/Tokyo:20261105T203000
+SUMMARY:【NIGHTMARE】TOUR 2026 極夜行 <福岡・DRUM Be-1>
+LOCATION:DRUM Be-1
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/4993\n
+ 開場/開演: OPEN 17:00 / START 17:30
+URL:https://nightmare-web.com/schedule/detail/4993
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-5000@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:【NIGHTMARE】34thシングル「極夜行」リリースイベン
+ ト
+LOCATION:
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/5000\n
+ 開場/開演: 未掲載
+URL:https://nightmare-web.com/schedule/detail/5000
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43986@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261106T173000
+DTEND;TZID=Asia/Tokyo:20261106T203000
+SUMMARY:【MAMA.】1st SINGLE RELEASE ONE MAN TOUR 「湖に沈んだ街」
+LOCATION:埼玉県 浦和Narciss
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 986\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/43986
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-5038@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;TZID=Asia/Tokyo:20261108T130000
+DTEND;TZID=Asia/Tokyo:20261108T160000
+SUMMARY:【NIGHTMARE】YUKKE＋ONE 第3回
+LOCATION:新宿ロフトプラスワン
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/5038\n
+ 開場/開演: OPEN12:15 / START 13:00
+URL:https://nightmare-web.com/schedule/detail/5038
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43987@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261113T173000
+DTEND;TZID=Asia/Tokyo:20261113T203000
+SUMMARY:【MAMA.】1st SINGLE RELEASE ONE MAN TOUR 「湖に沈んだ街」
+LOCATION:栃木県 HANEN’S ROCK宇都宮 VJ-2
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 987\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/43987
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-5001@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:【NIGHTMARE】34thシングル「極夜行」リリースイベン
+ ト
+LOCATION:
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/5001\n
+ 開場/開演: 未掲載
+URL:https://nightmare-web.com/schedule/detail/5001
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-5002@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:【NIGHTMARE】34thシングル「極夜行」リリースイベン
+ ト
+LOCATION:
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/5002\n
+ 開場/開演: 未掲載
+URL:https://nightmare-web.com/schedule/detail/5002
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-44636@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261116T180000
+DTEND;TZID=Asia/Tokyo:20261116T210000
+SUMMARY:【MAMA.】バトルキマイラ2DAYS～愛をとりもどせ!!～D
+ AY1
+LOCATION:東京都 大塚Hearts+
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/44
+ 636\n開場/開演: 18:00 / 18:30
+URL:https://mama.fanpla.jp/live_information/detail/44636
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-44637@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261117T180000
+DTEND;TZID=Asia/Tokyo:20261117T210000
+SUMMARY:【MAMA.】バトルキマイラ2DAYS～愛をとりもどせ!!～D
+ AY2
+LOCATION:東京都 大塚Hearts+
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/44
+ 637\n開場/開演: 18:00 / 18:30
+URL:https://mama.fanpla.jp/live_information/detail/44637
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-4994@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;TZID=Asia/Tokyo:20261122T170000
+DTEND;TZID=Asia/Tokyo:20261122T200000
+SUMMARY:【NIGHTMARE】TOUR 2026 極夜行 <東京・EX THEATER ROPPONGI>
+LOCATION:EX THEATER ROPPONGI
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/4994\n
+ 開場/開演: OPEN 16:00 / START 17:00
+URL:https://nightmare-web.com/schedule/detail/4994
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43928@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261122T205000
+DTEND;TZID=Asia/Tokyo:20261122T235000
+SUMMARY:【MAMA.】かごめ&真presents「やってみようvol.8」
+LOCATION:東京都 Like an Edison東京本店
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 928\n開場/開演: 20:50 / 21:00
+URL:https://mama.fanpla.jp/live_information/detail/43928
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43988@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261126T173000
+DTEND;TZID=Asia/Tokyo:20261126T203000
+SUMMARY:【MAMA.】1st SINGLE RELEASE ONE MAN TOUR 「湖に沈んだ街」
+ FINAL
+LOCATION:東京都 新宿LOFT
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 988\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/43988
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-5003@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:【NIGHTMARE】34thシングル「極夜行」リリースイベン
+ ト
+LOCATION:
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/5003\n
+ 開場/開演: 未掲載
+URL:https://nightmare-web.com/schedule/detail/5003
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-45716@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261203T160000
+DTEND;TZID=Asia/Tokyo:20261203T190000
+SUMMARY:【MAMA.】アサガオ始動主催『0-100』
+LOCATION:東京都 池袋BlackHole
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/45
+ 716\n開場/開演: 16:00 / 16:30
+URL:https://mama.fanpla.jp/live_information/detail/45716
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-5009@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:【NIGHTMARE】Manga Barcelona
+LOCATION:
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/5009\n
+ 開場/開演: 未掲載
+URL:https://nightmare-web.com/schedule/detail/5009
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-5010@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:【NIGHTMARE】Manga Barcelona
+LOCATION:
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/5010\n
+ 開場/開演: 未掲載
+URL:https://nightmare-web.com/schedule/detail/5010
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43929@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261219T205000
+DTEND;TZID=Asia/Tokyo:20261219T235000
+SUMMARY:【MAMA.】かごめ&真presents「やってみようvol.9」
+LOCATION:東京都 Like an Edison東京本店
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 929\n開場/開演: 20:50 / 21:00
+URL:https://mama.fanpla.jp/live_information/detail/43929
+END:VEVENT
+BEGIN:VEVENT
+UID:nightmare-5039@live-calendar
+DTSTAMP:20261221T003601Z
+DTSTART;TZID=Asia/Tokyo:20261220T170000
+DTEND;TZID=Asia/Tokyo:20261220T200000
+SUMMARY:【NIGHTMARE】TOUR 2026 リヴィド <愛知>
+LOCATION:名古屋THE BOTTOM LINE
+DESCRIPTION:公式情報: https://nightmare-web.com/schedule/detail/5039\n
+ 開場/開演: OPEN 16:30 / START 17:00
+URL:https://nightmare-web.com/schedule/detail/5039
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-46611@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261220T233000
+DTEND;TZID=Asia/Tokyo:20261221T023000
+SUMMARY:【MAMA.】MAMA. presents MIDNIGHT LIVE 「冷凍湖」
+LOCATION:東京都 club asia
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/46
+ 611\n開場/開演: 23:30 / 00:15
+URL:https://mama.fanpla.jp/live_information/detail/46611
+END:VEVENT
+BEGIN:VEVENT
 UID:nightmare-5040@live-calendar
-DTSTAMP:20261220T175135Z
+DTSTAMP:20261221T003601Z
 DTSTART;TZID=Asia/Tokyo:20261221T183000
 DTEND;TZID=Asia/Tokyo:20261221T213000
 SUMMARY:【NIGHTMARE】TOUR 2026 リヴィド <大阪>
@@ -18,7 +622,7 @@ URL:https://nightmare-web.com/schedule/detail/5040
 END:VEVENT
 BEGIN:VEVENT
 UID:poraliscope-468528@live-calendar
-DTSTAMP:20261220T175214Z
+DTSTAMP:20261221T003640Z
 DTSTART;TZID=Asia/Tokyo:20261222T182000
 DTEND;TZID=Asia/Tokyo:20261222T212000
 SUMMARY:【The Poraliscope】FOWS pre.『MONOLITHIC RESONANCE vol.4』
@@ -29,7 +633,7 @@ URL:https://poraliscope.bitfan.id/contents/468528
 END:VEVENT
 BEGIN:VEVENT
 UID:nightmare-5041@live-calendar
-DTSTAMP:20261220T175135Z
+DTSTAMP:20261221T003601Z
 DTSTART;TZID=Asia/Tokyo:20261226T170000
 DTEND;TZID=Asia/Tokyo:20261226T200000
 SUMMARY:【NIGHTMARE】TOUR 2026 リヴィド <宮城>
@@ -40,7 +644,7 @@ URL:https://nightmare-web.com/schedule/detail/5041
 END:VEVENT
 BEGIN:VEVENT
 UID:nightmare-5042@live-calendar
-DTSTAMP:20261220T175135Z
+DTSTAMP:20261221T003601Z
 DTSTART;TZID=Asia/Tokyo:20261228T180000
 DTEND;TZID=Asia/Tokyo:20261228T210000
 SUMMARY:【NIGHTMARE】TOUR 2026 リヴィド <東京>
@@ -51,7 +655,7 @@ URL:https://nightmare-web.com/schedule/detail/5042
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45262@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20261229T173000
 DTEND;TZID=Asia/Tokyo:20261229T203000
 SUMMARY:【MAMA.】CRY BABY. 2026 LAST 会員限定ONE MAN LIVE『破水』
@@ -62,7 +666,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45262
 END:VEVENT
 BEGIN:VEVENT
 UID:poraliscope-457451@live-calendar
-DTSTAMP:20261220T175214Z
+DTSTAMP:20261221T003640Z
 DTSTART;TZID=Asia/Tokyo:20261230T133000
 DTEND;TZID=Asia/Tokyo:20261230T163000
 SUMMARY:【The Poraliscope】THIS VERY DAY & ReG presents "CLEAR FES 2026"
@@ -73,7 +677,7 @@ URL:https://poraliscope.bitfan.id/contents/457451
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45253@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270108T173000
 DTEND;TZID=Asia/Tokyo:20270108T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA
@@ -84,7 +688,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45253
 END:VEVENT
 BEGIN:VEVENT
 UID:nightmare-5053@live-calendar
-DTSTAMP:20261220T175135Z
+DTSTAMP:20261221T003601Z
 DTSTART;TZID=Asia/Tokyo:20270111T170000
 DTEND;TZID=Asia/Tokyo:20270111T200000
 SUMMARY:【NIGHTMARE】FC LIMITED LIVE 2027 <東京>
@@ -95,7 +699,7 @@ URL:https://nightmare-web.com/schedule/detail/5053
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45254@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270111T173000
 DTEND;TZID=Asia/Tokyo:20270111T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA」
@@ -106,7 +710,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45254
 END:VEVENT
 BEGIN:VEVENT
 UID:kizu-0b60554759247d735a75@live-calendar
-DTSTAMP:20261220T175137Z
+DTSTAMP:20261221T003603Z
 DTSTART;TZID=Asia/Tokyo:20270111T173000
 DTEND;TZID=Asia/Tokyo:20270111T203000
 SUMMARY:【キズ】キズ 男限定GIG『漢地獄』
@@ -117,7 +721,7 @@ URL:https://www.ki-zu.com/schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45255@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270112T173000
 DTEND;TZID=Asia/Tokyo:20270112T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA」
@@ -128,7 +732,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45255
 END:VEVENT
 BEGIN:VEVENT
 UID:poraliscope-474286@live-calendar
-DTSTAMP:20261220T175214Z
+DTSTAMP:20261221T003640Z
 DTSTART;TZID=Asia/Tokyo:20270121T182000
 DTEND;TZID=Asia/Tokyo:20270121T212000
 SUMMARY:【The Poraliscope】HAKUAI × FOWS pre.『Fearless Night with You 
@@ -140,7 +744,7 @@ URL:https://poraliscope.bitfan.id/contents/474286
 END:VEVENT
 BEGIN:VEVENT
 UID:poraliscope-465304@live-calendar
-DTSTAMP:20261220T175214Z
+DTSTAMP:20261221T003640Z
 DTSTART;TZID=Asia/Tokyo:20270122T181500
 DTEND;TZID=Asia/Tokyo:20270122T211500
 SUMMARY:【The Poraliscope】ReG presents "SOULBEAT"
@@ -151,7 +755,7 @@ URL:https://poraliscope.bitfan.id/contents/465304
 END:VEVENT
 BEGIN:VEVENT
 UID:kizu-411ce9f331d30495bb2b@live-calendar
-DTSTAMP:20261220T175137Z
+DTSTAMP:20261221T003603Z
 DTSTART;TZID=Asia/Tokyo:20270123T160000
 DTEND;TZID=Asia/Tokyo:20270123T190000
 SUMMARY:【キズ】BLOG MAGAZINE 限定 キズ単独裏公演 『睦月』
@@ -162,7 +766,7 @@ URL:https://www.ki-zu.com/schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:poraliscope-467393@live-calendar
-DTSTAMP:20261220T175214Z
+DTSTAMP:20261221T003640Z
 DTSTART;TZID=Asia/Tokyo:20270128T183000
 DTEND;TZID=Asia/Tokyo:20270128T213000
 SUMMARY:【The Poraliscope】すきに踊れ！vol.1
@@ -173,7 +777,7 @@ URL:https://poraliscope.bitfan.id/contents/467393
 END:VEVENT
 BEGIN:VEVENT
 UID:nightmare-5054@live-calendar
-DTSTAMP:20261220T175135Z
+DTSTAMP:20261221T003601Z
 DTSTART;TZID=Asia/Tokyo:20270129T183000
 DTEND;TZID=Asia/Tokyo:20270129T213000
 SUMMARY:【NIGHTMARE】FC LIMITED LIVE 2027 <宮城>
@@ -184,7 +788,7 @@ URL:https://nightmare-web.com/schedule/detail/5054
 END:VEVENT
 BEGIN:VEVENT
 UID:poraliscope-482526@live-calendar
-DTSTAMP:20261220T175214Z
+DTSTAMP:20261221T003640Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:【The Poraliscope】FOWS × TRAëLL presents『SIDE EFFECT』
@@ -195,7 +799,7 @@ URL:https://poraliscope.bitfan.id/contents/482526
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45256@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270212T173000
 DTEND;TZID=Asia/Tokyo:20270212T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA」
@@ -206,7 +810,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45256
 END:VEVENT
 BEGIN:VEVENT
 UID:poraliscope-475623@live-calendar
-DTSTAMP:20261220T175214Z
+DTSTAMP:20261221T003640Z
 DTSTART;TZID=Asia/Tokyo:20270212T184500
 DTEND;TZID=Asia/Tokyo:20270212T214500
 SUMMARY:【The Poraliscope】-ReG 17th Anniversary LIVE-
@@ -217,7 +821,7 @@ URL:https://poraliscope.bitfan.id/contents/475623
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45257@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270219T173000
 DTEND;TZID=Asia/Tokyo:20270219T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA」
@@ -228,7 +832,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45257
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-48331@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270223T160000
 DTEND;TZID=Asia/Tokyo:20270223T190000
 SUMMARY:【MAMA.】『Aiming』Multiple
@@ -239,7 +843,7 @@ URL:https://mama.fanpla.jp/live_information/detail/48331
 END:VEVENT
 BEGIN:VEVENT
 UID:poraliscope-482575@live-calendar
-DTSTAMP:20261220T175214Z
+DTSTAMP:20261221T003640Z
 DTSTART;TZID=Asia/Tokyo:20270225T190000
 DTEND;TZID=Asia/Tokyo:20270225T220000
 SUMMARY:【The Poraliscope】【出演決定】2027年2月25日(火)新宿M
@@ -252,7 +856,7 @@ URL:https://poraliscope.bitfan.id/contents/482575
 END:VEVENT
 BEGIN:VEVENT
 UID:kizu-b21a20b1426893392b9b@live-calendar
-DTSTAMP:20261220T175137Z
+DTSTAMP:20261221T003603Z
 DTSTART;TZID=Asia/Tokyo:20270227T160000
 DTEND;TZID=Asia/Tokyo:20270227T190000
 SUMMARY:【キズ】キズ 単独公演『武道館』
@@ -263,7 +867,7 @@ URL:https://www.ki-zu.com/schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45258@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270228T173000
 DTEND;TZID=Asia/Tokyo:20270228T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA」
@@ -274,7 +878,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45258
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-47012@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270305T173000
 DTEND;TZID=Asia/Tokyo:20270305T203000
 SUMMARY:【MAMA.】ギャロ⼗七周年祭-第捨肆夜-∞MAMA. WORLD'S E
@@ -286,7 +890,7 @@ URL:https://mama.fanpla.jp/live_information/detail/47012
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45259@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270312T173000
 DTEND;TZID=Asia/Tokyo:20270312T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA」
@@ -297,7 +901,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45259
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45260@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270327T173000
 DTEND;TZID=Asia/Tokyo:20270327T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA」
@@ -308,7 +912,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45260
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45261@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270328T173000
 DTEND;TZID=Asia/Tokyo:20270328T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA」
@@ -319,7 +923,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45261
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-48330@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:【MAMA.】アサガオ主催3MANイベント

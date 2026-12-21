@@ -6,8 +6,302 @@ METHOD:PUBLISH
 X-WR-CALNAME:MAMA.
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
+UID:mama-39466@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20260906T173000
+DTEND;TZID=Asia/Tokyo:20260906T203000
+SUMMARY:【MAMA.】MAMA. 三ヶ月連続ONE MAN LIVE「水深-10994m」
+LOCATION:東京都 下北沢近松
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/39
+ 466\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/39466
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-40633@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20260910T180000
+DTEND;TZID=Asia/Tokyo:20260910T210000
+SUMMARY:【MAMA.】DRUGS presents 感染審問会 vol.1
+LOCATION:東京都 池袋EDGE
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/40
+ 633\n開場/開演: 18:00 / 18:30
+URL:https://mama.fanpla.jp/live_information/detail/40633
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-42223@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20260911T173000
+DTEND;TZID=Asia/Tokyo:20260911T203000
+SUMMARY:【MAMA.】MAMA. 単独公演「命が泣いている。-序-」
+LOCATION:埼玉県 浦和Narciss
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/42
+ 223\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/42223
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-42228@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20260916T173000
+DTEND;TZID=Asia/Tokyo:20260916T203000
+SUMMARY:【MAMA.】MAMA. 命依生誕 単独公演 「命が泣いている
+ 。」
+LOCATION:埼玉県 埼玉会館 (小ホール)
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/42
+ 228\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/42228
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-41203@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20260920T133000
+DTEND;TZID=Asia/Tokyo:20260920T163000
+SUMMARY:【MAMA.】Vijuttoke主催「Vijuttoke!!Festtoke!!2026」
+LOCATION:愛知県 名古屋E.L.L3会場（ElectricLadyLand / ell.FITS ALL 
+ / ell.SIZE）
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/41
+ 203\n開場/開演: 13:30 / 14:30
+URL:https://mama.fanpla.jp/live_information/detail/41203
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43926@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20260921T205000
+DTEND;TZID=Asia/Tokyo:20260921T235000
+SUMMARY:【MAMA.】かごめ&真presents 「やってみようvol.6」
+LOCATION:東京都 Like an Edison東京本店
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 926\n開場/開演: 20:50 / 21:00
+URL:https://mama.fanpla.jp/live_information/detail/43926
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-39470@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20260925T180000
+DTEND;TZID=Asia/Tokyo:20260925T210000
+SUMMARY:【MAMA.】MAMA. presents 三ヶ月連続2MAN LIVE 「浸水」
+LOCATION:東京都 大塚Hearts+
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/39
+ 470\n開場/開演: 18:00 / 18:30
+URL:https://mama.fanpla.jp/live_information/detail/39470
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-41256@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20260929T103000
+DTEND;TZID=Asia/Tokyo:20260929T133000
+SUMMARY:【MAMA.】BugLug主催Fes.『バグサミ 2026東京』
+LOCATION:東京都 Spotify O-EAST/Spotify O-WEST/Spotify O-Crest/Spotify O-
+ nest/duo MUSIC EXCHANGE/clubasia
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/41
+ 256\n開場/開演: 10:30 / 12:00
+URL:https://mama.fanpla.jp/live_information/detail/41256
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-42733@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261005T163000
+DTEND;TZID=Asia/Tokyo:20261005T193000
+SUMMARY:【MAMA.】BlackHole -17th Anniversary -【真夏の聖戦】
+LOCATION:東京都 池袋BlackHole
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/42
+ 733\n開場/開演: 16:30 / 17:00
+URL:https://mama.fanpla.jp/live_information/detail/42733
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43983@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261011T173000
+DTEND;TZID=Asia/Tokyo:20261011T203000
+SUMMARY:【MAMA.】1st SINGLE RELEASE ONE MAN TOUR 「湖に沈んだ街」
+LOCATION:千葉県 DOMe柏
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 983\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/43983
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43933@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261013T180000
+DTEND;TZID=Asia/Tokyo:20261013T210000
+SUMMARY:【MAMA.】MAMA. × グラビティ共同主催 「臨月」
+LOCATION:東京都 池袋BlackHole
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 933\n開場/開演: 18:00 / 18:30
+URL:https://mama.fanpla.jp/live_information/detail/43933
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43984@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261016T173000
+DTEND;TZID=Asia/Tokyo:20261016T203000
+SUMMARY:【MAMA.】1st SINGLE RELEASE ONE MAN TOUR 「湖に沈んだ街」
+LOCATION:神奈川県 川崎セルビアンナイト
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 984\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/43984
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-42065@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261018T170000
+DTEND;TZID=Asia/Tokyo:20261018T200000
+SUMMARY:【MAMA.】Home party
+LOCATION:茨城県 club SONIC mito
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/42
+ 065\n開場/開演: 17:00 / 17:30
+URL:https://mama.fanpla.jp/live_information/detail/42065
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43985@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261019T173000
+DTEND;TZID=Asia/Tokyo:20261019T203000
+SUMMARY:【MAMA.】1st SINGLE RELEASE ONE MAN TOUR 「湖に沈んだ街」
+LOCATION:茨城県 club SONIC 水戸
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 985\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/43985
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43927@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261023T205000
+DTEND;TZID=Asia/Tokyo:20261023T235000
+SUMMARY:【MAMA.】かごめ&真presents「やってみようvol.7」
+LOCATION:東京都 Like an Edison東京本店
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 927\n開場/開演: 20:50 / 21:00
+URL:https://mama.fanpla.jp/live_information/detail/43927
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43124@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261026T163000
+DTEND;TZID=Asia/Tokyo:20261026T193000
+SUMMARY:【MAMA.】MASKED HALLOWEEN 2026 -7days+1- day.2「NIGHTMARE IN WON
+ DERLAND」
+LOCATION:東京都 SHIBUYA PLEASURE PLEASURE
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 124\n開場/開演: 16:30 / 17:00
+URL:https://mama.fanpla.jp/live_information/detail/43124
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43925@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261103T183000
+DTEND;TZID=Asia/Tokyo:20261103T213000
+SUMMARY:【MAMA.】CHAQLA.vs MAMA.2MANLIVE 【毒入りミルクはスピ
+ の味】
+LOCATION:東京都 SHIBUYA THE GAME
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 925\n開場/開演: 18:30 / 19:00
+URL:https://mama.fanpla.jp/live_information/detail/43925
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43986@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261106T173000
+DTEND;TZID=Asia/Tokyo:20261106T203000
+SUMMARY:【MAMA.】1st SINGLE RELEASE ONE MAN TOUR 「湖に沈んだ街」
+LOCATION:埼玉県 浦和Narciss
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 986\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/43986
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43987@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261113T173000
+DTEND;TZID=Asia/Tokyo:20261113T203000
+SUMMARY:【MAMA.】1st SINGLE RELEASE ONE MAN TOUR 「湖に沈んだ街」
+LOCATION:栃木県 HANEN’S ROCK宇都宮 VJ-2
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 987\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/43987
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-44636@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261116T180000
+DTEND;TZID=Asia/Tokyo:20261116T210000
+SUMMARY:【MAMA.】バトルキマイラ2DAYS～愛をとりもどせ!!～D
+ AY1
+LOCATION:東京都 大塚Hearts+
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/44
+ 636\n開場/開演: 18:00 / 18:30
+URL:https://mama.fanpla.jp/live_information/detail/44636
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-44637@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261117T180000
+DTEND;TZID=Asia/Tokyo:20261117T210000
+SUMMARY:【MAMA.】バトルキマイラ2DAYS～愛をとりもどせ!!～D
+ AY2
+LOCATION:東京都 大塚Hearts+
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/44
+ 637\n開場/開演: 18:00 / 18:30
+URL:https://mama.fanpla.jp/live_information/detail/44637
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43928@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261122T205000
+DTEND;TZID=Asia/Tokyo:20261122T235000
+SUMMARY:【MAMA.】かごめ&真presents「やってみようvol.8」
+LOCATION:東京都 Like an Edison東京本店
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 928\n開場/開演: 20:50 / 21:00
+URL:https://mama.fanpla.jp/live_information/detail/43928
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43988@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261126T173000
+DTEND;TZID=Asia/Tokyo:20261126T203000
+SUMMARY:【MAMA.】1st SINGLE RELEASE ONE MAN TOUR 「湖に沈んだ街」
+ FINAL
+LOCATION:東京都 新宿LOFT
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 988\n開場/開演: 17:30 / 18:00
+URL:https://mama.fanpla.jp/live_information/detail/43988
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-45716@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261203T160000
+DTEND;TZID=Asia/Tokyo:20261203T190000
+SUMMARY:【MAMA.】アサガオ始動主催『0-100』
+LOCATION:東京都 池袋BlackHole
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/45
+ 716\n開場/開演: 16:00 / 16:30
+URL:https://mama.fanpla.jp/live_information/detail/45716
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-43929@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261219T205000
+DTEND;TZID=Asia/Tokyo:20261219T235000
+SUMMARY:【MAMA.】かごめ&真presents「やってみようvol.9」
+LOCATION:東京都 Like an Edison東京本店
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/43
+ 929\n開場/開演: 20:50 / 21:00
+URL:https://mama.fanpla.jp/live_information/detail/43929
+END:VEVENT
+BEGIN:VEVENT
+UID:mama-46611@live-calendar
+DTSTAMP:20261221T003544Z
+DTSTART;TZID=Asia/Tokyo:20261220T233000
+DTEND;TZID=Asia/Tokyo:20261221T023000
+SUMMARY:【MAMA.】MAMA. presents MIDNIGHT LIVE 「冷凍湖」
+LOCATION:東京都 club asia
+DESCRIPTION:公式情報: https://mama.fanpla.jp/live_information/detail/46
+ 611\n開場/開演: 23:30 / 00:15
+URL:https://mama.fanpla.jp/live_information/detail/46611
+END:VEVENT
+BEGIN:VEVENT
 UID:mama-45262@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20261229T173000
 DTEND;TZID=Asia/Tokyo:20261229T203000
 SUMMARY:【MAMA.】CRY BABY. 2026 LAST 会員限定ONE MAN LIVE『破水』
@@ -18,7 +312,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45262
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45253@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270108T173000
 DTEND;TZID=Asia/Tokyo:20270108T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA
@@ -29,7 +323,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45253
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45254@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270111T173000
 DTEND;TZID=Asia/Tokyo:20270111T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA」
@@ -40,7 +334,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45254
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45255@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270112T173000
 DTEND;TZID=Asia/Tokyo:20270112T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA」
@@ -51,7 +345,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45255
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45256@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270212T173000
 DTEND;TZID=Asia/Tokyo:20270212T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA」
@@ -62,7 +356,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45256
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45257@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270219T173000
 DTEND;TZID=Asia/Tokyo:20270219T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA」
@@ -73,7 +367,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45257
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-48331@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270223T160000
 DTEND;TZID=Asia/Tokyo:20270223T190000
 SUMMARY:【MAMA.】『Aiming』Multiple
@@ -84,7 +378,7 @@ URL:https://mama.fanpla.jp/live_information/detail/48331
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45258@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270228T173000
 DTEND;TZID=Asia/Tokyo:20270228T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA」
@@ -95,7 +389,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45258
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-47012@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270305T173000
 DTEND;TZID=Asia/Tokyo:20270305T203000
 SUMMARY:【MAMA.】ギャロ⼗七周年祭-第捨肆夜-∞MAMA. WORLD'S E
@@ -107,7 +401,7 @@ URL:https://mama.fanpla.jp/live_information/detail/47012
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45259@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270312T173000
 DTEND;TZID=Asia/Tokyo:20270312T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA」
@@ -118,7 +412,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45259
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45260@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270327T173000
 DTEND;TZID=Asia/Tokyo:20270327T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA」
@@ -129,7 +423,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45260
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-45261@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;TZID=Asia/Tokyo:20270328T173000
 DTEND;TZID=Asia/Tokyo:20270328T203000
 SUMMARY:【MAMA.】MAMA. 東名阪×3 RELEASE TOUR@2027 「MANTRA」
@@ -140,7 +434,7 @@ URL:https://mama.fanpla.jp/live_information/detail/45261
 END:VEVENT
 BEGIN:VEVENT
 UID:mama-48330@live-calendar
-DTSTAMP:20261220T175127Z
+DTSTAMP:20261221T003544Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:【MAMA.】アサガオ主催3MANイベント
