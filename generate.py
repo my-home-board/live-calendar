@@ -199,6 +199,14 @@ def fold(line):
     return "\r\n".join(out)
 
 
+def normalize_title(title):
+    """【アーティスト名】の直後に同じアーティスト名が続く場合は後ろを消す。"""
+    m = re.match(r"【([^】]+)】\1[ \u3000]?", title)
+    if m:
+        return f"【{m.group(1)}】" + title[m.end():]
+    return title
+
+
 def write_calendar(events, calendar_name, dest, extra_blocks=()):
     stamp = datetime.now(
         ZoneInfo("UTC")
@@ -223,7 +231,7 @@ def write_calendar(events, calendar_name, dest, extra_blocks=()):
             f"DTSTAMP:{stamp}",
             dtline("DTSTART", e["start"]),
             dtline("DTEND", e["end"]),
-            f'SUMMARY:{esc(e["title"])}',
+            f'SUMMARY:{esc(normalize_title(e["title"]))}',
             f'LOCATION:{esc(e["location"])}',
             f'DESCRIPTION:{esc(e["description"])}',
             f'URL:{e["url"]}',
@@ -272,6 +280,12 @@ def archived_past_blocks(path, new_uids):
         if uid in new_uids:
             continue
 
+        block = re.sub(
+            r"^SUMMARY:【([^】]+)】\1[ \u3000]?",
+            r"SUMMARY:【\1】",
+            block,
+            flags=re.M,
+        )
         kept.append((dt, block))
 
     return kept
